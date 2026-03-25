@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ml">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ml"
+        android:layout_width="364dp"
+        android:layout_height="150dp"
+        android:layout_row="0"
+        android:layout_column="0"
+        android:layout_marginTop="40dp"
+        app:srcCompat="@drawable/ml" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="374dp"
+        android:layout_row="1"
+        android:layout_column="0"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Why do we need Machine Learning?
+
+Traditional programming requires exact instructions and doesn’t handle complex tasks like understanding images or language well. It can’t efficiently process large amounts of data. Machine Learning solves these problems by learning from examples and making predictions without fixed rules.
+
+Let's see various reasons why it is important:
+
+1. Solving Complex Business Problems
+
+Traditional programming struggles with tasks like language understanding and medical diagnosis. ML learns from data and predicts outcomes easily.
+Handling Large Volumes of Data
+The internet generates huge amounts of data every day. Machine Learning processes and analyzes this data quickly by providing valuable insights and real-time predictions.
+
+Examples:
+
+Fraud detection in financial transactions.
+Personalized feed recommendations on Facebook and Instagram from billions of interactions.
+Automate Repetitive Tasks
+ML automates time-consuming, repetitive tasks with high accuracy hence reducing manual work and errors.
+
+Examples:
+
+Gmail filtering spam emails automatically.
+Chatbots handling order tracking and password resets.
+Automating large-scale invoice analysis for key insights.
+4. Personalized User Experience
+ML enhances user experience by tailoring recommendations to individual preferences. It analyze user behavior to deliver highly relevant content.
+
+Examples:
+
+Netflix suggesting movies and TV shows based on our viewing history.
+E-commerce sites recommending products we're likely to buy.
+5. Self Improvement in Performance
+ML models evolve and improve with more data helps in making them smarter over time. They adapt to user behavior and increase their performance.
+
+Examples:
+
+Voice assistants like Siri and Alexa learning our preferences and accents.
+Search engines refining results based on user interaction.
+Self-driving cars improving decisions using millions of miles of driving data."
+            android:textSize="16sp" />
+
+    </ScrollView>
+
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/randomImage"
+        android:layout_width="364dp"
+        android:layout_height="150dp"
+        android:layout_row="3"
+        android:layout_column="0"
+        app:srcCompat="@drawable/mll" />
+
+</GridLayout>

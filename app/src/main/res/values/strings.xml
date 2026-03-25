@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Fully Functional App</string>
+    <string name="info_text">
+Get started with Android
+Complete a codelab or dive deep into a training course for an overview of key Android development topics. Learn to build apps that look great and work seamlessly across the diverse range of Android devices—from phones to tablets, foldables, ChromeOS devices, car displays, and even XR.
+
+Develop Android apps with Kotlin
+Write better Android apps faster with Kotlin. Kotlin is a modern statically typed programming language used by over 60% of professional Android developers that helps boost productivity, developer satisfaction, and code safety.
+
+Learn Java For App Development - A Complete Guide
+Java is one of the powerful general-purpose programming languages, created in 1995 by Sun Microsystems (now owned by Oracle). Java is Object-Oriented. However, it is not considered as pure object-oriented as it provides support for primitive data types (like int, char, etc). Java syntax is similar to C/C++. But Java does not provide low-level programming functionalities like pointers. Also, Java code is always written in the form of classes and objects.
+
+</string>
+
+    <string name="web_text">
+        Web development refers to building, creating, and maintaining websites. It includes aspects such as web design, web publishing, web programming, and database management. It is the creation of an application that works over the internet, i.e., websites.
+
+        Users accesses a website through a web browser such as Chrome, Firefox, or Safari.
+        Browser sends an HTTP request to the web server to fetch the required webpage.
+        Web server processes the request and may interact with a database to retrieve or store data.
+        After processing, the server sends a response back to the browser containing the webpage resources.
+        The browser renders and displays the webpage to the user while security mechanisms like HTTPS help protect data and prevent attacks.
+    </string>
+
+    <string name="ios_text">
+        The job market has a great demand for qualified iOS developers. iOS development popularly known as “Apple Development”, is so called because the only recruiter of iOS developers is Apple Inc. The world of iOS programming is continually changing, with new tools and features appearing frequently. To remain competitive in the job market, developers must keep up with the most recent advancements and constantly enhance their skills. It can be pleasant and rewarding to combine technical expertise with creative problem-solving while creating an iOS app.
+
+All things considered, working as an iOS developer might be a fantastic career choice for those who appreciate programming, solving issues, and utilizing cutting-edge technology. In this engaging and well-paying industry, you can succeed if you have the necessary qualifications and experience.
+    </string>
+
+</resources>
